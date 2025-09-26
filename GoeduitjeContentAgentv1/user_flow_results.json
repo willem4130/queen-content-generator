@@ -1,0 +1,54 @@
+[
+  {
+    "step": "User Registration/Login",
+    "status": "failed",
+    "error": "Authentication failed: {\"detail\":\"Incorrect username or password\"}"
+  },
+  {
+    "step": "Create Band Profile",
+    "status": "failed",
+    "error": "Not authenticated"
+  },
+  {
+    "step": "Setup Content Categories",
+    "status": "passed",
+    "details": {
+      "category_id": 1,
+      "existing": true
+    }
+  },
+  {
+    "step": "Generate AI Content",
+    "status": "failed",
+    "error": "Missing prerequisites"
+  },
+  {
+    "step": "Verify Content Quality",
+    "status": "failed",
+    "error": "Generated content file not found"
+  },
+  {
+    "step": "Test Social Media Posts",
+    "status": "failed",
+    "error": "Social posts test failed: [Errno 2] No such file or directory: 'generated_content_flow.json'"
+  },
+  {
+    "step": "Test Translation",
+    "status": "failed",
+    "error": "Translation test failed: [Errno 2] No such file or directory: 'generated_content_flow.json'"
+  },
+  {
+    "step": "Full System Health",
+    "status": "passed",
+    "details": {
+      "endpoints": {
+        "health": true,
+        "database": false,
+        "version": false
+      },
+      "api_key_configured": true,
+      "using_mock_llm": true,
+      "all_healthy": false
+    }
+  }
+]
